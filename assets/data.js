@@ -223,6 +223,15 @@ window.VMACTIONS_DATA = {
       ]
     },
     {
+      "name": "LiberNT",
+      "os": "libernt",
+      "dir": "libernt-vm",
+      "arches": [
+        "x86_64",
+        "aarch64"
+      ]
+    },
+    {
       "name": "Redox OS",
       "os": "redox",
       "dir": "redox-vm",
@@ -248,8 +257,8 @@ window.VMACTIONS_DATA = {
     }
   ],
   "counts": {
-    "systems": 27,
+    "systems": 28,
     "arches": 10,
-    "combos": 56
+    "combos": 58
   }
 };

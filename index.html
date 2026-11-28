@@ -212,6 +212,10 @@
         <span class="tick">&#10003;</span>
         <code>vmactions/reactos-vm@v1</code>
       </li>
+      <li data-os="libernt">
+        <span class="tick">&#10003;</span>
+        <code>vmactions/libernt-vm@v1</code>
+      </li>
       <li data-os="redox">
         <span class="tick">&#10003;</span>
         <code>vmactions/redox-vm@v1</code>
@@ -232,7 +236,7 @@
     <div class="stats">
 <!-- BEGIN generated:counts -->
     <div class="stat">
-      <span class="stat-n">27</span>
+      <span class="stat-n">28</span>
       <span class="stat-l"><span lang="en">systems</span><span lang="zh">个系统</span></span>
     </div>
     <div class="stat">
@@ -240,7 +244,7 @@
       <span class="stat-l"><span lang="en">architectures</span><span lang="zh">种架构</span></span>
     </div>
     <div class="stat">
-      <span class="stat-n">56</span>
+      <span class="stat-n">58</span>
       <span class="stat-l"><span lang="en">OS-arch combinations</span><span lang="zh">个系统-架构组合</span></span>
     </div>
 <!-- END generated:counts -->
@@ -722,6 +726,19 @@
           <td class="no"><span aria-hidden="true">&middot;</span></td>
           <td class="no"><span aria-hidden="true">&middot;</span></td>
         </tr>
+        <tr data-os="libernt">
+          <th scope="row"><svg class="os-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>LiberNT</th>
+          <td class="yes"><code>tar</code></td>
+          <td class="yes"><code>tar</code></td>
+          <td class="no"><span aria-hidden="true">&middot;</span></td>
+          <td class="no"><span aria-hidden="true">&middot;</span></td>
+          <td class="no"><span aria-hidden="true">&middot;</span></td>
+          <td class="no"><span aria-hidden="true">&middot;</span></td>
+          <td class="no"><span aria-hidden="true">&middot;</span></td>
+          <td class="no"><span aria-hidden="true">&middot;</span></td>
+          <td class="no"><span aria-hidden="true">&middot;</span></td>
+          <td class="no"><span aria-hidden="true">&middot;</span></td>
+        </tr>
         <tr data-os="redox">
           <th scope="row"><svg class="os-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg>Redox OS</th>
           <td class="yes"><code>tar</code></td>
@@ -844,7 +861,7 @@
       <h3><span class="dot"></span>MidnightBSD</h3>
       <p class="uses"><code>vmactions/midnightbsd-vm@v1</code></p>
       <dl>
-      <div class="row"><dt><span lang="en">Default release</span><span lang="zh">默认版本</span></dt><dd><code>4.0.8</code> <span class="dim">(6 <span lang="en">releases</span><span lang="zh">个版本</span>)</span></dd></div>
+      <div class="row"><dt><span lang="en">Default release</span><span lang="zh">默认版本</span></dt><dd><code>4.0.9</code> <span class="dim">(7 <span lang="en">releases</span><span lang="zh">个版本</span>)</span></dd></div>
       <div class="row"><dt><span lang="en">Architectures</span><span lang="zh">支持架构</span></dt><dd><code>x86_64</code></dd></div>
       <div class="row"><dt><span lang="en">Sync</span><span lang="zh">同步方式</span></dt><dd><span class="sync"><code>x86_64</code> rsync, scp, sshfs, nfs, tar</span></dd></div>
       <div class="row"><dt><span lang="en">Shell</span><span lang="zh">默认 shell</span></dt><dd>The default login shell in MidnightBSD is <code>tcsh</code>.</dd></div>
@@ -1049,6 +1066,17 @@
       <div class="row"><dt><span lang="en">prepare example</span><span lang="zh">prepare 示例</span></dt><dd><code>ver</code></dd></div>
       </dl>
       <p class="links"><a href="https://github.com/vmactions/reactos-vm"><span lang="en">Repository</span><span lang="zh">仓库</span></a><a href="https://github.com/anyvm-org/reactos-builder"><span lang="en">Image builder</span><span lang="zh">镜像 builder</span></a></p>
+    </article>
+    <article class="card" data-os="libernt">
+      <h3><span class="dot"></span>LiberNT</h3>
+      <p class="uses"><code>vmactions/libernt-vm@v1</code></p>
+      <dl>
+      <div class="row"><dt><span lang="en">Default release</span><span lang="zh">默认版本</span></dt><dd><code>nt10.0-043-2555</code> <span class="dim">(1 <span lang="en">releases</span><span lang="zh">个版本</span>)</span></dd></div>
+      <div class="row"><dt><span lang="en">Architectures</span><span lang="zh">支持架构</span></dt><dd><code>x86_64</code> <code>aarch64</code></dd></div>
+      <div class="row"><dt><span lang="en">Sync</span><span lang="zh">同步方式</span></dt><dd><span class="sync"><code>x86_64</code> tar</span><span class="sync"><code>aarch64</code> tar</span></dd></div>
+      <div class="row"><dt><span lang="en">prepare example</span><span lang="zh">prepare 示例</span></dt><dd><code>ver</code></dd></div>
+      </dl>
+      <p class="links"><a href="https://github.com/vmactions/libernt-vm"><span lang="en">Repository</span><span lang="zh">仓库</span></a><a href="https://github.com/anyvm-org/libernt-builder"><span lang="en">Image builder</span><span lang="zh">镜像 builder</span></a></p>
     </article>
     <article class="card" data-os="redox">
       <h3><span class="dot"></span>Redox OS</h3>

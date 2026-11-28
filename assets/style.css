@@ -120,6 +120,7 @@
   --os-openeuler:    #204bb9;  /* official logo png, as published */
   --os-blissos:      #0080ff;  /* blissos.org neon.css, as-is */
   --os-reactos:      #467fbf;  /* reactos.org style.blue.css, as published */
+  --os-libernt:      #cf67e9;  /* DERIVED -- anyvm.org hue; its own #0161B6 sits on reactos */
   --os-redox:        #21a973;  /* DERIVED -- Redox marks are black; #2fd694 darkened */
   --os-riscos:       #ff44cd;  /* DERIVED -- #ffa2e6 (anyvm.org authored hue) darkened */
 }
@@ -151,6 +152,7 @@
     --os-openeuler:    #5b8cf0;  /* #204bb9 lifted */
     --os-blissos:      #0080ff;  /* as-is */
     --os-reactos:      #5f9bdd;  /* #467fbf lifted */
+    --os-libernt:      #cf67e9;  /* DERIVED, as-is */
     --os-redox:        #2fd694;  /* DERIVED, as-is */
     --os-riscos:       #ffa2e6;  /* DERIVED, as-is */
   }
@@ -182,6 +184,7 @@
   --os-openeuler:    #204bb9;
   --os-blissos:      #0080ff;
   --os-reactos:      #467fbf;
+  --os-libernt:      #cf67e9;
   --os-redox:        #21a973;
   --os-riscos:       #ff44cd;
 }
@@ -212,6 +215,7 @@
   --os-openeuler:    #5b8cf0;
   --os-blissos:      #0080ff;
   --os-reactos:      #5f9bdd;
+  --os-libernt:      #cf67e9;
   --os-redox:        #2fd694;
   --os-riscos:       #ffa2e6;
 }
@@ -253,6 +257,7 @@
 [data-os="openeuler"]    { --os-color: var(--os-openeuler); }
 [data-os="blissos"]      { --os-color: var(--os-blissos); }
 [data-os="reactos"]      { --os-color: var(--os-reactos); }
+[data-os="libernt"]      { --os-color: var(--os-libernt); }
 [data-os="redox"]        { --os-color: var(--os-redox); }
 [data-os="riscos"]       { --os-color: var(--os-riscos); }
 

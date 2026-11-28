@@ -51,7 +51,7 @@ const ORDER = [
   'solaris-vm', 'omnios-vm', 'openindiana-vm', 'tribblix-vm',
   'haiku-vm', 'hurd-vm', 'ubuntu-vm', 'debian-vm', 'alpine-vm',
   'almalinux-vm', 'rockylinux-vm', 'openeuler-vm', 'blissos-vm',
-  'reactos-vm', 'redox-vm', 'riscos-vm', 'plan9-vm',
+  'reactos-vm', 'libernt-vm', 'redox-vm', 'riscos-vm', 'plan9-vm',
 ];
 
 // VM_NAME in datafile.ini is written for the generated READMEs and does not
