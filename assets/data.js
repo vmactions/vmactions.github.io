@@ -9,7 +9,8 @@ window.VMACTIONS_DATA = {
         "x86_64",
         "aarch64",
         "riscv64",
-        "powerpc64"
+        "powerpc64",
+        "ppc64le"
       ]
     },
     {
@@ -259,6 +260,6 @@ window.VMACTIONS_DATA = {
   "counts": {
     "systems": 28,
     "arches": 10,
-    "combos": 58
+    "combos": 59
   }
 };

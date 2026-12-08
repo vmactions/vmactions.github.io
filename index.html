@@ -244,7 +244,7 @@
       <span class="stat-l"><span lang="en">architectures</span><span lang="zh">种架构</span></span>
     </div>
     <div class="stat">
-      <span class="stat-n">58</span>
+      <span class="stat-n">59</span>
       <span class="stat-l"><span lang="en">OS-arch combinations</span><span lang="zh">个系统-架构组合</span></span>
     </div>
 <!-- END generated:counts -->
@@ -421,7 +421,7 @@
           <td class="yes"><code>rsync</code> <code>scp</code> <code>sshfs</code> <code>nfs</code> <code>tar</code></td>
           <td class="yes"><code>nfs</code> <code>scp</code> <code>tar</code></td>
           <td class="no"><span aria-hidden="true">&middot;</span></td>
-          <td class="no"><span aria-hidden="true">&middot;</span></td>
+          <td class="yes"><code>nfs</code> <code>scp</code> <code>tar</code></td>
           <td class="no"><span aria-hidden="true">&middot;</span></td>
           <td class="no"><span aria-hidden="true">&middot;</span></td>
           <td class="no"><span aria-hidden="true">&middot;</span></td>
@@ -806,8 +806,8 @@
       <p class="uses"><code>vmactions/freebsd-vm@v1</code></p>
       <dl>
       <div class="row"><dt><span lang="en">Default release</span><span lang="zh">默认版本</span></dt><dd><code>15.1</code> <span class="dim">(17 <span lang="en">releases</span><span lang="zh">个版本</span>)</span></dd></div>
-      <div class="row"><dt><span lang="en">Architectures</span><span lang="zh">支持架构</span></dt><dd><code>x86_64</code> <code>aarch64</code> <code>riscv64</code> <code>powerpc64</code></dd></div>
-      <div class="row"><dt><span lang="en">Sync</span><span lang="zh">同步方式</span></dt><dd><span class="sync"><code>x86_64</code> rsync, scp, sshfs, nfs, tar</span><span class="sync"><code>aarch64</code> rsync, scp, sshfs, nfs, tar</span><span class="sync"><code>riscv64</code> rsync, scp, sshfs, nfs, tar</span><span class="sync"><code>powerpc64</code> nfs, scp, tar</span></dd></div>
+      <div class="row"><dt><span lang="en">Architectures</span><span lang="zh">支持架构</span></dt><dd><code>x86_64</code> <code>aarch64</code> <code>riscv64</code> <code>powerpc64</code> <code>ppc64le</code></dd></div>
+      <div class="row"><dt><span lang="en">Sync</span><span lang="zh">同步方式</span></dt><dd><span class="sync"><code>x86_64</code> rsync, scp, sshfs, nfs, tar</span><span class="sync"><code>aarch64</code> rsync, scp, sshfs, nfs, tar</span><span class="sync"><code>riscv64</code> rsync, scp, sshfs, nfs, tar</span><span class="sync"><code>powerpc64</code> nfs, scp, tar</span><span class="sync"><code>ppc64le</code> nfs, scp, tar</span></dd></div>
       <div class="row"><dt><span lang="en">Shell</span><span lang="zh">默认 shell</span></dt><dd>The default login shell in FreeBSD(before 14.0) is <code>tcsh</code>.  https://docs.freebsd.org/en/articles/linux-users/#shells</dd></div>
       </dl>
       <p class="links"><a href="https://github.com/vmactions/freebsd-vm"><span lang="en">Repository</span><span lang="zh">仓库</span></a><a href="https://github.com/anyvm-org/freebsd-builder"><span lang="en">Image builder</span><span lang="zh">镜像 builder</span></a></p>
