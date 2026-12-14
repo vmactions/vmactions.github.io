@@ -524,6 +524,9 @@ pre code {
 /* The simulated run. Decorative: aria-hidden in the markup. */
 
 .run {
+  display: flex;
+  flex-direction: column;
+  align-self: stretch;
   background: var(--surface);
   border: 1px solid var(--rule);
   border-radius: var(--radius);
@@ -544,6 +547,14 @@ pre code {
 }
 
 .run-list { list-style: none; margin: 0; padding: 6px 0; }
+
+/* Page through the jobs inside the panel, keeping the tour below the workflow. */
+.run-list.cycling { position: relative; flex: 1 1 0; height: 0; padding: 0; overflow: hidden; }
+.run-list.cycling li { height: 12.5%; }
+@media (max-width: 900px) {
+  .run-list.cycling { flex: 0 0 132px; }
+  .run-list.cycling li { height: calc(100% / 3); }
+}
 
 .run-list li {
   display: flex;
@@ -604,6 +615,40 @@ pre code {
 }
 
 html[data-lang="zh"] .stat-l { text-transform: none; letter-spacing: .02em; }
+
+/* --------------------------------------------------------- video tour */
+
+#video { padding: clamp(24px, 6svh, 64px) 0; scroll-margin-top: 64px; }
+.tour {
+  position: relative; aspect-ratio: 16 / 9; margin: 0 auto;
+  /* Fit the frame below the sticky nav, allowing for both section gutters. */
+  max-width: calc((88svh - 76px) * 16 / 9);
+}
+.tour-frame {
+  position: absolute; top: 0; left: 0; width: 100%; height: 100%;
+  overflow: hidden; border-radius: var(--radius); background: #000; box-shadow: var(--shadow);
+}
+.tour-frame video { display: block; width: 100%; height: 100%; object-fit: contain; }
+.tour-frame video[controlslist~="nofullscreen"]::-webkit-media-controls-fullscreen-button { display: none; }
+.tour-frame.expanded { position: fixed; z-index: 60; border-radius: 0; }
+.tour-frame button {
+  display: none; place-items: center; position: absolute;
+  right: 16px; top: 16px; width: 44px; height: 44px; cursor: pointer;
+  color: #fff; background: rgba(0, 0, 0, 0.68);
+  border: 1px solid rgba(255, 255, 255, .6); border-radius: 50%;
+}
+.tour-frame :focus-visible { outline: 2px solid #fff; outline-offset: -4px; }
+.tour-frame .tour-fullscreen:not([hidden]),
+.tour-frame.expanded .tour-close { display: grid; }
+.tour-frame.expanded .tour-fullscreen { right: 68px; }
+.tour-frame:fullscreen .tour-close { display: none; }
+.tour-frame:fullscreen .tour-fullscreen { right: 16px; }
+.tour-frame:not(:fullscreen) .tour-fullscreen path:last-child,
+.tour-frame:fullscreen .tour-fullscreen path:first-child { display: none; }
+@media (max-width: 600px) {
+  .tour-frame button { width: 36px; height: 36px; top: 6px; right: 6px; }
+  .tour-frame.expanded:not(:fullscreen) .tour-fullscreen { right: 48px; }
+}
 
 /* ------------------------------------------------------------ diagram */
 
@@ -729,7 +774,7 @@ html[data-lang="zh"] .stat-l { text-transform: none; letter-spacing: .02em; }
 }
 
 .card dt { color: var(--ink-dim); font-family: var(--mono); font-size: .76rem; }
-.card dd { margin: 0; }
+.card dd { margin: 0; overflow-wrap: anywhere; }
 
 .card dd code { font-size: .76rem; white-space: normal; }
 

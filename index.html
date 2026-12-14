@@ -112,7 +112,7 @@
       <div class="run" aria-hidden="true">
         <div class="run-head">
           <span>Actions</span>
-          <span class="dim" style="margin-left:auto">20 jobs</span>
+          <span class="dim" style="margin-left:auto" id="job-count"></span>
         </div>
         <ul class="run-list" id="run-list">
 <!-- BEGIN generated:run -->
@@ -248,6 +248,32 @@
       <span class="stat-l"><span lang="en">OS-arch combinations</span><span lang="zh">个系统-架构组合</span></span>
     </div>
 <!-- END generated:counts -->
+    </div>
+  </div>
+</section>
+
+<section class="section" id="video" aria-label="VM Actions video">
+  <div class="wrap">
+    <div class="tour">
+      <div class="tour-frame">
+        <video controls playsinline preload="auto" width="1280" height="720"
+               poster="/assets/vmactions-tour.webp" src="/assets/vmactions-tour.mp4"
+               data-hd-src="/assets/vmactions-tour-1080p.mp4"
+               aria-label="VM Actions (1:20)">
+          <a href="/assets/vmactions-tour.mp4">VM Actions (MP4, 1:20)</a>
+        </video>
+        <button type="button" class="tour-fullscreen" aria-label="Enter fullscreen" hidden>
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M3 8V3h5m4 0h5v5m0 4v5h-5m-4 0H3v-5"/>
+            <path d="M8 3v5H3m14 0h-5V3m0 14v-5h5M3 12h5v5"/>
+          </svg>
+        </button>
+        <button type="button" class="tour-close" aria-label="Exit expanded view">
+          <svg width="20" height="20" viewBox="0 0 20 20" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M4 4l12 12M4 16L16 4"/>
+          </svg>
+        </button>
+      </div>
     </div>
   </div>
 </section>
